@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sgplot_pagevalues",
+  "source_file": "Code.sas",
+  "source_blob_sha": "76d8a5d1126f72c6e8845879803177b3a9453612",
+  "source_commit": "1af0f4d50a09a44b6472e64f607023189e8e2878",
+  "notes": "SGPLOT box/bar charts of PageValues and the PROC UNIVARIATE histogram from Code.sas; CSV import replaced by a generated stand-in."
+}
