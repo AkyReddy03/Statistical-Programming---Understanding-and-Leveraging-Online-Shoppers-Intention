@@ -1,0 +1,300 @@
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     1
+
+                                                  The MEANS Procedure
+
+                                        Variable                   N Miss      N
+                                        ----------------------------------------
+                                        Administrative                  0    100
+                                        Administrative_Duration         0    100
+                                        Informational                   0    100
+                                        Informational_Duration          0    100
+                                        ProductRelated                  0    100
+                                        ProductRelated_Duration         0    100
+                                        BounceRates                     0    100
+                                        ExitRates                       0    100
+                                        PageValues                      0    100
+                                        SpecialDay                      0    100
+                                        OperatingSystems                0    100
+                                        Browser                         0    100
+                                        Region                          0    100
+                                        TrafficType                     0    100
+                                        ----------------------------------------
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     2
+
+                                                  The MEANS Procedure
+
+             Variable                     N            Mean         Std Dev         Minimum         Maximum
+             ----------------------------------------------------------------------------------------------
+             Administrative             100       4.0300000       2.5993589       0.0000000       8.0000000
+             Administrative_Duration    100     117.1900000      64.0594255       1.0000000     233.0000000
+             Informational              100       1.5000000       1.1236664       0.0000000       3.0000000
+             Informational_Duration     100      56.0000000      35.5334527       0.0000000     110.0000000
+             ProductRelated             100      32.3000000      17.3441109       3.0000000      62.0000000
+             ProductRelated_Duration    100     981.6000000     502.5675893     117.0000000    1821.0000000
+             BounceRates                100       0.0950000       0.0579533       0.0000000       0.1900000
+             ExitRates                  100       0.1003000       0.0548359       0.0100000       0.1900000
+             PageValues                 100       5.1800000       6.7635087       0.0000000      21.0000000
+             SpecialDay                 100       0.1360000       0.2649643       0.0000000       1.0000000
+             ----------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                            Browser    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            1                 16     16.00           16        16.00
+                            2                 16     16.00           32        32.00
+                            3                 17     17.00           49        49.00
+                            4                 17     17.00           66        66.00
+                            5                 17     17.00           83        83.00
+                            6                 17     17.00          100       100.00
+
+                                                                Cumulative    Cumulative
+                             Month    Frequency    Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             Aug             10     10.00           10        10.00
+                             Dec             10     10.00           20        20.00
+                             Feb             10     10.00           30        30.00
+                             Jul             10     10.00           40        40.00
+                             Jun             10     10.00           50        50.00
+                             Mar             10     10.00           60        60.00
+                             May             10     10.00           70        70.00
+                             Nov             10     10.00           80        80.00
+                             Oct             10     10.00           90        90.00
+                             Sep             10     10.00          100       100.00
+
+                                                                     Cumulative    Cumulative
+                       OperatingSystems    Frequency    Percent     Frequency      Percent
+                       -------------------------------------------------------------------------
+                       1                          25     25.00           25        25.00
+                       2                          25     25.00           50        50.00
+                       3                          25     25.00           75        75.00
+                       4                          25     25.00          100       100.00
+
+                                                                Cumulative    Cumulative
+                            Region    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            1                11     11.00           11        11.00
+                            2                11     11.00           22        22.00
+                            3                11     11.00           33        33.00
+                            4                11     11.00           44        44.00
+                            5                11     11.00           55        55.00
+                            6                11     11.00           66        66.00
+                            7                11     11.00           77        77.00
+                            8                12     12.00           89        89.00
+                            9                11     11.00          100       100.00
+
+                                                                 Cumulative    Cumulative
+                            Revenue    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            FALSE             80     80.00           80        80.00
+                            TRUE              20     20.00          100       100.00
+
+                                                                   Cumulative    Cumulative
+                          TrafficType    Frequency    Percent     Frequency      Percent
+                          --------------------------------------------------------------------
+                          1                     12     12.00           12        12.00
+                          2                     13     13.00           25        25.00
+                          3                     12     12.00           37        37.00
+                          4                     13     13.00           50        50.00
+                          5                     13     13.00           63        63.00
+                          6                     12     12.00           75        75.00
+                          7                     13     13.00           88        88.00
+                          8                     12     12.00          100       100.00
+
+                                                                      Cumulative    Cumulative
+                       VisitorType          Frequency    Percent     Frequency      Percent
+                       --------------------------------------------------------------------------
+                       New_Visitor                 14     14.00           14        14.00
+                       Other                        4      4.00           18        18.00
+                       Returning_Visitor           82     82.00          100       100.00
+
+                                                                 Cumulative    Cumulative
+                            Weekend    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            FALSE             75     75.00           75        75.00
+                            TRUE              25     25.00          100       100.00
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     4
+
+                                                   The FREQ Procedure
+
+                                            Table of VisitorType by Revenue
+
+                                      VisitorType       Revenue
+
+                                      Frequency        |
+                                      Percent          |
+                                      Row Pct          |
+                                      Col Pct          |FALSE   |TRUE    |  Total
+                                      -----------------+--------+--------+
+                                      New_Visitor      |     11 |      3 |     14
+                                                       |  11.00 |   3.00 |  14.00
+                                                       |  78.57 |  21.43 |
+                                                       |  13.75 |  15.00 |
+                                      -----------------+--------+--------+
+                                      Other            |      3 |      1 |      4
+                                                       |   3.00 |   1.00 |   4.00
+                                                       |  75.00 |  25.00 |
+                                                       |   3.75 |   5.00 |
+                                      -----------------+--------+--------+
+                                      Returning_Visitor|     66 |     16 |     82
+                                                       |  66.00 |  16.00 |  82.00
+                                                       |  80.49 |  19.51 |
+                                                       |  82.50 |  80.00 |
+                                      -----------------+--------+--------+
+                                      Total                  80       20      100
+                                                          80.00    20.00   100.00
+
+                                     Statistics for Table of VisitorType by Revenue
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2      0.0926    0.9548
+                                 Likelihood Ratio Chi-Square    2      0.0889    0.9565
+                                 Mantel-Haenszel Chi-Square     1      0.0448    0.8324
+                                 Phi Coefficient                       0.0304
+                                 Contingency Coefficient               0.0304
+                                 Cramer's V                            0.0304
+
+            WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   Sample Size = 100
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     5
+
+                                                   The FREQ Procedure
+
+                                               Table of Month by Revenue
+
+                                          Month     Revenue
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |FALSE   |TRUE    |  Total
+                                          ---------+--------+--------+
+                                          Aug      |      9 |      1 |     10
+                                                   |   9.00 |   1.00 |  10.00
+                                                   |  90.00 |  10.00 |
+                                                   |  11.25 |   5.00 |
+                                          ---------+--------+--------+
+                                          Dec      |      7 |      3 |     10
+                                                   |   7.00 |   3.00 |  10.00
+                                                   |  70.00 |  30.00 |
+                                                   |   8.75 |  15.00 |
+                                          ---------+--------+--------+
+                                          Feb      |      9 |      1 |     10
+                                                   |   9.00 |   1.00 |  10.00
+                                                   |  90.00 |  10.00 |
+                                                   |  11.25 |   5.00 |
+                                          ---------+--------+--------+
+                                          Jul      |      8 |      2 |     10
+                                                   |   8.00 |   2.00 |  10.00
+                                                   |  80.00 |  20.00 |
+                                                   |  10.00 |  10.00 |
+                                          ---------+--------+--------+
+                                          Jun      |      8 |      2 |     10
+                                                   |   8.00 |   2.00 |  10.00
+                                                   |  80.00 |  20.00 |
+                                                   |  10.00 |  10.00 |
+                                          ---------+--------+--------+
+                                          Mar      |      9 |      1 |     10
+                                                   |   9.00 |   1.00 |  10.00
+                                                   |  90.00 |  10.00 |
+                                                   |  11.25 |   5.00 |
+                                          ---------+--------+--------+
+                                          May      |      8 |      2 |     10
+                                                   |   8.00 |   2.00 |  10.00
+                                                   |  80.00 |  20.00 |
+                                                   |  10.00 |  10.00 |
+                                          ---------+--------+--------+
+                                          Nov      |      7 |      3 |     10
+                                                   |   7.00 |   3.00 |  10.00
+                                                   |  70.00 |  30.00 |
+                                                   |   8.75 |  15.00 |
+                                          ---------+--------+--------+
+                                          Oct      |      7 |      3 |     10
+                                                   |   7.00 |   3.00 |  10.00
+                                                   |  70.00 |  30.00 |
+                                                   |   8.75 |  15.00 |
+                                          ---------+--------+--------+
+                                          Sep      |      8 |      2 |     10
+                                                   |   8.00 |   2.00 |  10.00
+                                                   |  80.00 |  20.00 |
+                                                   |  10.00 |  10.00 |
+                                          ---------+--------+--------+
+                                          Total          80       20      100
+                                                      80.00    20.00   100.00
+
+                                        Statistics for Table of Month by Revenue
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9      3.7500    0.9271
+                                 Likelihood Ratio Chi-Square    9      3.8915    0.9184
+                                 Mantel-Haenszel Chi-Square     1      0.6075    0.4357
+                                 Phi Coefficient                       0.1936
+                                 Contingency Coefficient               0.1901
+                                 Cramer's V                            0.1936
+
+            WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   Sample Size = 100
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     6
+
+                                                   The FREQ Procedure
+
+                                              Table of Weekend by Revenue
+
+                                          Weekend     Revenue
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |FALSE   |TRUE    |  Total
+                                          ---------+--------+--------+
+                                          FALSE    |     61 |     14 |     75
+                                                   |  61.00 |  14.00 |  75.00
+                                                   |  81.33 |  18.67 |
+                                                   |  76.25 |  70.00 |
+                                          ---------+--------+--------+
+                                          TRUE     |     19 |      6 |     25
+                                                   |  19.00 |   6.00 |  25.00
+                                                   |  76.00 |  24.00 |
+                                                   |  23.75 |  30.00 |
+                                          ---------+--------+--------+
+                                          Total          80       20      100
+                                                      80.00    20.00   100.00
+
+                                       Statistics for Table of Weekend by Revenue
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.3333    0.5637
+                                 Likelihood Ratio Chi-Square    1      0.3235    0.5695
+                                 Continuity Adj. Chi-Square     1      0.0833    0.7728
+                                 Mantel-Haenszel Chi-Square     1      0.3300    0.5657
+                                 Phi Coefficient                       0.0577
+                                 Contingency Coefficient               0.0576
+                                 Cramer's V                            0.0577
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                           61
+                                 Left-sided Pr <= F                             0.8088
+                                 Right-sided Pr >= F                            0.3765
+
+                                 Table Probability (P)                          0.1853
+                                 Two-sided Pr <= P                              0.5722
+
+                                                   Sample Size = 100
+

@@ -1,0 +1,85 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Stand-in for the PROC IMPORT of online_shoppers_intention.csv: 100 deterministic rows with the same columns */
+4          data online_shoppers;
+5            length Month $4 VisitorType $17 Revenue Weekend $5;
+6            do i = 1 to 100;
+7              Administrative = mod(i*7, 9);
+8              Administrative_Duration = Administrative*23 + mod(i*13, 50);
+9              Informational = mod(i*5, 4);
+10             Informational_Duration = Informational*31 + mod(i*3, 20);
+11             ProductRelated = 3 + mod(i*11, 60);
+12             ProductRelated_Duration = ProductRelated*29 + mod(i*17, 90);
+13             BounceRates = round(mod(i*3, 20)/100, 0.001);
+14             ExitRates = round(0.01 + mod(i*7, 19)/100, 0.001);
+15             PageValues = max(0, round(mod(i*19, 41) - 22 + mod(i, 3)*2, 0.01));
+16             SpecialDay = (mod(i, 6) = 0)*0.6 + (mod(i, 10) = 0)*0.4;
+17             select (mod(i, 10));
+18               when (0) Month = 'Feb';
+19               when (1) Month = 'Mar';
+20               when (2) Month = 'May';
+21               when (3) Month = 'Jun';
+22               when (4) Month = 'Jul';
+23               when (5) Month = 'Aug';
+24               when (6) Month = 'Sep';
+25               when (7) Month = 'Oct';
+26               when (8) Month = 'Nov';
+27               otherwise Month = 'Dec';
+28             end;
+29             OperatingSystems = 1 + mod(i*3, 4);
+30             Browser = 1 + mod(i*5, 6);
+31             Region = 1 + mod(i*7, 9);
+32             TrafficType = 1 + mod(i*11, 8);
+33             if mod(i, 7) = 0 then VisitorType = 'New_Visitor';
+34             else if mod(i, 23) = 0 then VisitorType = 'Other';
+35             else VisitorType = 'Returning_Visitor';
+36             if mod(i, 4) = 0 then Weekend = 'TRUE'; else Weekend = 'FALSE';
+37             if PageValues > 8 + mod(i*5, 13) then Revenue = 'TRUE'; else Revenue = 'FALSE';
+38             output;
+39           end;
+40           drop i;
+41         run;
+NOTE: DATA WORK.ONLINE_SHOPPERS
+
+
+NOTE: The data set WORK.ONLINE_SHOPPERS has 100 observations and 18 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+42
+43         /* Basic descriptive analysis */
+44         proc means data=online_shoppers nmiss n;
+45         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+46
+47         PROC MEANS DATA=online_shoppers;
+48         VAR Administrative Administrative_Duration Informational Informational_Duration ProductRelated ProductRelated_Duration BounceRates ExitRates PageValues SpecialDay;
+49         RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+50
+51         PROC FREQ DATA=online_shoppers;
+52         TABLES Browser Month OperatingSystems Region Revenue TrafficType VisitorType Weekend;
+53         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+54
+55         PROC FREQ DATA=online_shoppers;
+56             TABLES VisitorType*Revenue / CHISQ;
+57         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+58
+59         PROC FREQ DATA=online_shoppers;
+60           TABLES Month*Revenue / CHISQ;
+61         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+62
+63         PROC FREQ DATA=online_shoppers;
+64           TABLES Weekend*Revenue / CHISQ;
+65         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

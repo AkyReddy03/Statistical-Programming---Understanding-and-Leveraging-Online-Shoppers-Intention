@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_descriptive_means_freq_chisq",
+  "source_file": "Code.sas",
+  "source_blob_sha": "76d8a5d1126f72c6e8845879803177b3a9453612",
+  "source_commit": "1af0f4d50a09a44b6472e64f607023189e8e2878",
+  "notes": "PROC MEANS, PROC FREQ and the three CHISQ cross-tabs from Code.sas; the PROC IMPORT of the CSV (not in the repo) is replaced by a 100-row generated stand-in with the same columns."
+}

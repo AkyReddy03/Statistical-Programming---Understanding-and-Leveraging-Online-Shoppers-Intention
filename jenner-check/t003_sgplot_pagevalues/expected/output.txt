@@ -1,0 +1,190 @@
+                                         Bar Chart of PageValues by VisitorType                                        1
+                                                                                   08:38 Tuesday, December 1, 2026
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  PageValues
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     5.18    Sum Observations           518
+                            Std Deviation      6.76350874    Variance            45.7450505
+                            Skewness           0.94170722    Kurtosis            -0.6029171
+                            Uncorrected SS           7212    Corrected SS           4528.76
+                            Coeff Variation    130.569667    Std Error Mean      0.67635087
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     5.180000     Std Deviation            6.76351
+                                 Median   0.000000     Variance                45.74505
+                                 Mode     0.000000     Range                   21.00000
+                                                       Interquartile Range     10.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.658747    Pr > |t|    <.0001
+                                    Sign           M        24    Pr >= |M|   <.0001
+                                    Signed Rank    S       588    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        21.0
+                                                99%             20.5
+                                                95%             18.5
+                                                90%             16.5
+                                                75% Q3          10.5
+                                                50% Median       0.0
+                                                25% Q1           0.0
+                                                10%              0.0
+                                                5%               0.0
+                                                1%               0.0
+                                                0% Min           0.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0       100        19        71
+                                                0        98        19        97
+                                                0        96        20         2
+                                                0        95        20        28
+                                                0        93        21        56
+
+
+
+
+      Fitted Normal Distribution for PageValues
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu            5.18
+Std Dev     Sigma     6.763509
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.29812456   Pr > D        <0.010
+Cramer-von Mises    W-Sq    1.82312987   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    10.2138555   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000    -10.55427
+     5.0      0.00000     -5.94498
+    10.0      0.00000     -3.48779
+    25.0      0.00000      0.61808
+    50.0      0.00000      5.18000
+    75.0     10.50000      9.74192
+    90.0     16.50000     13.84779
+    95.0     18.50000     16.30498
+    99.0     20.50000     20.91427
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  ExitRates
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                   0.1003    Sum Observations         10.03
+                            Std Deviation      0.05483594    Variance            0.00300698
+                            Skewness           -0.0094342    Kurtosis            -1.2085408
+                            Uncorrected SS         1.3037    Corrected SS          0.297691
+                            Coeff Variation    54.6719195    Std Error Mean      0.00548359
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.100300     Std Deviation            0.05484
+                                 Median   0.100000     Variance                 0.00301
+                                 Mode     0.030000     Range                    0.18000
+                                                       Interquartile Range      0.10000
+
+     Note: The mode displayed is the smallest of 5 modes with a count of 6.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.29093    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       0.190
+                                                99%            0.190
+                                                95%            0.185
+                                                90%            0.175
+                                                75% Q3         0.150
+                                                50% Median     0.100
+                                                25% Q1         0.050
+                                                10%            0.025
+                                                5%             0.015
+                                                1%             0.010
+                                                0% Min         0.010
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             0.01        95      0.19         8
+                                             0.01        76      0.19        27
+                                             0.01        57      0.19        46
+                                             0.01        38      0.19        65
+                                             0.01        19      0.19        84
+
+
+
+
+      Fitted Normal Distribution for ExitRates
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu          0.1003
+Std Dev     Sigma     0.054836
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.08762203   Pr > D         0.058
+Cramer-von Mises    W-Sq    0.17086043   Pr > W-Sq      0.014
+Anderson-Darling    A-Sq    1.25900698   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.01000     -0.02727
+     5.0      0.01500      0.01010
+    10.0      0.02500      0.03002
+    25.0      0.05000      0.06331
+    50.0      0.10000      0.10030
+    75.0      0.15000      0.13729
+    90.0      0.17500      0.17058
+    95.0      0.18500      0.19050
+    99.0      0.19000      0.22787
+

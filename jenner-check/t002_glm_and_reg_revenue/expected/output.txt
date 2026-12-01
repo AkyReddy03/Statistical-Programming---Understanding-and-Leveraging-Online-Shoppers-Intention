@@ -1,0 +1,166 @@
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information                  
+
+                              Class       Levels  Values                                 
+                              --------  --------  ---------------------------------------
+                              Month           10  Aug Dec Feb Jul Jun Mar May Nov Oct Sep
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                   The GLM Procedure
+                                          Dependent Variable: Revenue_numeric                    
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   9      0.60000000   0.06666667      0.39    0.9373
+                       Error                  90     15.40000000   0.17111111                    
+                       Corrected Total        99     16.00000000                                 
+
+                                  R-Square  Coeff Var  Root MSE  Revenue_numeric Mean
+                                  --------  ---------  --------  --------------------
+                                  0.037500   206.8279  0.413656              0.200000
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Month            9  0.60000000   0.06666667      0.39    0.9373
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Month            9   0.60000000   0.06666667      0.39    0.9373
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: Revenue_numeric                                           
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1  10.24500  10.24500    174.46    <.0001
+                           Error                  98   5.75500   0.05872                    
+                           Corrected Total        99  16.00000                              
+
+                               Root MSE             0.24233    R-Square            0.6403
+                               Dependent Mean       0.20000    Adj R-Sq            0.6366
+                               Coeff Var          121.16565
+
+                                                  Parameter Estimates                        
+
+                           Variable          DF  Estimate  Standard Error   t Value  Pr > |t|
+                           ----------  --------  --------  --------------  --------  --------
+                           Intercept          1  -0.04637         0.03058     -1.52    0.1326
+                           PageValues         1   0.04756         0.00360     13.21    <.0001
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: Revenue_numeric                                           
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   0.04359   0.04359      0.27    0.6060
+                           Error                  98  15.95641   0.16282                    
+                           Corrected Total        99  16.00000                              
+
+                               Root MSE             0.40351    R-Square            0.0027
+                               Dependent Mean       0.20000    Adj R-Sq           -0.0075
+                               Coeff Var          201.75510
+
+                                                  Parameter Estimates                          
+
+                         Variable              DF  Estimate  Standard Error   t Value  Pr > |t|
+                         --------------  --------  --------  --------------  --------  --------
+                         Intercept              1   0.16747         0.07471      2.24    0.0272
+                         Administrative         1   0.00807         0.01560      0.52    0.6060
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: Revenue_numeric                                           
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   0.20429   0.20429      1.27    0.2630
+                           Error                  98  15.79571   0.16118                    
+                           Corrected Total        99  16.00000                              
+
+                               Root MSE             0.40147    R-Square            0.0128
+                               Dependent Mean       0.20000    Adj R-Sq            0.0027
+                               Coeff Var          200.73658
+
+                                                  Parameter Estimates                          
+
+                         Variable              DF  Estimate  Standard Error   t Value  Pr > |t|
+                         --------------  --------  --------  --------------  --------  --------
+                         Intercept              1   0.28460         0.08520      3.34    0.0012
+                         ProductRelated         1  -0.00262         0.00233     -1.13    0.2630
+
+
+                                                   The Jenner System               08:38 Tuesday, December 1, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: Revenue_numeric                                           
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                               Stepwise Selection: Step 1
+                           Variable PageValues Entered: R-Square = 0.6403 and C(p) = -5.3535
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1  10.24500  10.24500    174.46    <.0001
+                           Error                  98   5.75500   0.05872                    
+                           Corrected Total        99  16.00000                              
+
+                     Variable    Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ----------  ------------------  --------------  ----------  --------  --------
+                     Intercept             -0.04637         0.03058     0.13505      2.30    0.1326
+                     PageValues             0.04756         0.00360    10.24500    174.46    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                          All variables left in the model are significant at the 0.1500 level.
+
+
+                     No other variable met the 0.1500 significance level for entry into the model.
+
+
+                                               Summary of Stepwise Selection                                                
+
+    Step  Variable Entered  Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+--------  ----------------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+       1  PageValues                                       1            0.6403          0.6403   -5.3535    174.46    <.0001
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_glm_and_reg_revenue",
+  "source_file": "Code.sas",
+  "source_blob_sha": "76d8a5d1126f72c6e8845879803177b3a9453612",
+  "source_commit": "1af0f4d50a09a44b6472e64f607023189e8e2878",
+  "notes": "Revenue_numeric derivation, PROC GLM by Month and the PROC REG models incl. stepwise, from Code.sas; CSV import replaced by a generated stand-in. The PROC CORR step is omitted."
+}
